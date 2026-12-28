@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey, I'm Prajakta Kulkarni</h1>
+<h1 align="center"> 👋🏻 Hey, I'm Prajakta Kulkarni</h1>
 
 <h3 align="center">💜 Aspiring Developer | Tech Explorer | Code Voyager</h3>
 
